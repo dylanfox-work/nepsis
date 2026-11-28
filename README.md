@@ -24,6 +24,8 @@ Nepsis privately reads the open page and offers a timely Christian reflection dr
 
 I led the product concept, experience design, content system, implementation, and launch.
 
+Part of **AlertWork Extensions**, alongside [AlertWork](https://github.com/dylanfox-work/alertwork) and [MiraNotes](https://github.com/dylanfox-work/miranotes).
+
 ## Repository note
 
 This is a public product showcase. Production source code, matching logic, curated content systems, and infrastructure are maintained privately.
