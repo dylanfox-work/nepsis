@@ -26,7 +26,7 @@ Nepsis has its own accounts and posts; it does not require an X account or use t
 
 The website also includes a Scripture context card game: 207 selected NKJV passages and 414 two-choice questions. Read a passage, turn the card, and learn about its setting. Saved passages and progress stay on the device. No account or extension is required.
 
-The new interface matches the social app’s light/dark appearances, native typography, and gold accents. The questions, passage identifiers, and saved-progress format are unchanged.
+The website uses the social app’s light/dark appearances and gold accents, with the original Cormorant Garamond headings and italic emphasis. Body text and controls stay in a readable native typeface. The questions, passage identifiers, and saved-progress format are unchanged.
 
 <p><img src="assets/words-of-god.png" alt="A Words of God card with Matthew 11:28 and an icon of Christ" width="480"></p>
 
