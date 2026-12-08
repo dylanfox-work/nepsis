@@ -4,9 +4,7 @@
 
 An Orthodox Christian social app for parish life, conversation, and the life of the Church.
 
-[Website](https://nepsis.site) · [Open the app](https://dex-newsl.pages.dev) · [New website preview](https://social-app-preview.lordwatch-developer.pages.dev) · [Dylan’s portfolio](https://dylanfox.work)
-
-The app’s new address, `app.nepsis.site`, is being connected to the same existing app. The working Pages address above remains available during that transition.
+[Website](https://nepsis.site/) · [Open the app](https://app.nepsis.site/) · [Dylan’s portfolio](https://dylanfox.work)
 
 <p><img src="assets/preview.png" alt="The new Nepsis website, featuring the social app and My church feed" width="860"></p>
 
@@ -24,7 +22,7 @@ Nepsis has its own accounts and posts; it does not require an X account or use t
 
 ## Words of God
 
-The website also includes a Scripture context card game: 207 selected NKJV passages and 414 two-choice questions. Read a passage, turn the card, and learn about its setting. Saved passages and progress stay on the device. No account or extension is required.
+[Words of God](https://nepsis.site/words-of-god) is a Scripture context card game: 207 selected NKJV passages and 414 two-choice questions. Read a passage, turn the card, and learn about its setting. Saved passages and progress stay on the device. No account or extension is required.
 
 The website uses the social app’s light/dark appearances and gold accents, with the original Cormorant Garamond headings and italic emphasis. Body text and controls stay in a readable native typeface. The questions, passage identifiers, and saved-progress format are unchanged.
 
@@ -32,7 +30,7 @@ The website uses the social app’s light/dark appearances and gold accents, wit
 
 ## Optional browser companion
 
-The original Nepsis Chrome extension remains a separate companion. It matches page content locally to illustrated Christian Scripture and wisdom cards, with manual or scheduled reflections. Its setup, library, language options, and download are retained on the new website’s `/extension` page. It is not required to use the social app or game.
+The original Nepsis Chrome extension remains a separate companion. It matches page content locally to illustrated Christian Scripture and wisdom cards, with manual or scheduled reflections. Find its setup, library, language options, and download on the [extension page](https://nepsis.site/extension). It is not required to use the social app or game.
 
 ## Repository note
 
